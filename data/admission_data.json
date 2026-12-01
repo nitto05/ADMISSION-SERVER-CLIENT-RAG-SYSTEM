@@ -1,0 +1,164 @@
+{
+  "university": {
+    "name": "Silicon University",
+    "location": "Silicon Hills, Patia, Bhubaneswar, Odisha - 751024, India",
+    "website": "https://silicon.ac.in/",
+    "academic_session": "2026-27",
+    "data_reference": "Official Admission Brochure 2026-27",
+    "last_verified": "2026-11-21"
+  },
+  "knowledge": [
+    {
+      "id": "university_overview",
+      "category": "general",
+      "title": "About Silicon University",
+      "keywords": [
+        "university", "college", "location", "address",
+        "about", "campus", "silicon", "bhubaneswar",
+        "patia", "silicontech"
+      ],
+      "content": "Silicon University, Odisha is located at Silicon Hills, Patia, Bhubaneswar, Odisha - 751024. Its predecessor, Silicon Institute of Technology, began in 2001. Silicon University was formally established in 2024. SiliconTech is the engineering institute campus of the university.",
+      "source_name": "Official Silicon University website and admission brochure",
+      "source_url": "https://silicon.ac.in/"
+    },
+    {
+      "id": "programs",
+      "category": "courses",
+      "title": "Academic Programs Offered",
+      "keywords": [
+        "courses", "programs", "branches", "degrees",
+        "btech", "cse", "ece", "eee", "eie",
+        "vlsi", "mtech", "mca", "imca", "msc",
+        "data science", "molecular medicine"
+      ],
+      "content": "B.Tech programs include Computer Science and Engineering (CSE), Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), Electronics and Instrumentation Engineering (EIE), and Electronics Engineering (VLSI Design and Technology). Other programs include M.Tech in CSE, ECE and Power Engineering and Energy Systems; MCA; five-year Integrated BCA plus MCA; and M.Sc programs in Data Science, VLSI, Embedded Electronics and IIoT, Molecular Medicine, and Digital Healthcare Systems and Management.",
+      "source_name": "Silicon University Admissions 2026-27",
+      "source_url": "https://silicon.ac.in/admissions-at-silicon/"
+    },
+    {
+      "id": "btech_eligibility",
+      "category": "eligibility",
+      "title": "B.Tech Regular Admission Eligibility",
+      "keywords": [
+        "eligibility", "btech", "qualification",
+        "12th", "10+2", "physics", "mathematics",
+        "percentage", "marks", "45", "40",
+        "sc", "st", "cse", "jee"
+      ],
+      "content": "For regular B.Tech admission, candidates must have passed 10+2 or equivalent from a recognized Indian board with Physics and Mathematics as compulsory subjects, along with Computer Science, IT, Chemistry, Biochemistry or Biology as an optional subject. The minimum aggregate is 45% in Physics, Mathematics and the chosen optional subject. The minimum is 40% for Scheduled Caste and Scheduled Tribe candidates. Candidates must also satisfy the applicable admission and selection requirements.",
+      "source_name": "Admission Brochure 2026-27, Section 3.1",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "lateral_entry_eligibility",
+      "category": "eligibility",
+      "title": "B.Tech Lateral Entry Eligibility",
+      "keywords": [
+        "lateral", "lateral entry", "diploma",
+        "bsc", "second year", "third semester",
+        "engineering", "eligibility"
+      ],
+      "content": "B.Tech lateral entry candidates may qualify through a minimum three-year or two-year lateral-entry Diploma in Engineering and Technology with at least 45% marks, or a relevant B.Sc degree with at least 45% marks and Mathematics at the 10+2 level. The minimum is 40% for SC and ST candidates. The applicable OJEE lateral-entry admission and counselling requirements must also be satisfied.",
+      "source_name": "Admission Brochure 2026-27, Section 3.1",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "admission_process",
+      "category": "admission",
+      "title": "Admission and Selection Process",
+      "keywords": [
+        "admission", "process", "apply", "application",
+        "registration", "selection", "counselling",
+        "counseling", "oj ee", "ojee", "merit",
+        "seat", "allotment", "jee"
+      ],
+      "content": "Admission selection is merit-based through Silicon University-level counselling and/or OJEE counselling, as applicable to the program. Candidates register on the admission portal, complete the application form, upload required documents, and undergo verification. Merit lists and seat allocation are based on the applicable entrance examination scores or academic career marks. Selected candidates receive admission information through their registered mobile number and email. Candidates must pay the applicable seat acceptance and admission fees and report with original documents according to their admission offer and official schedule.",
+      "source_name": "Admission Notice 2026-27 and Admission Brochure 2026-27",
+      "source_url": "https://silicon.ac.in/admissions-at-silicon/"
+    },
+    {
+      "id": "documents",
+      "category": "documents",
+      "title": "Documents Required for Admission",
+      "keywords": [
+        "documents", "certificates", "mark sheets",
+        "marksheet", "identity", "aadhaar",
+        "photograph", "photo", "rank card",
+        "jee main", "ojee", "blood group",
+        "transfer certificate", "conduct certificate",
+        "allotment letter"
+      ],
+      "content": "The 2026-27 admission brochure lists the following documents as applicable to the program: final allotment letter from OJEE or Silicon University counselling; Class 10 certificate and marksheet; Class 12 certificate and marksheet; graduation, BCA, B.Tech or Diploma certificate and marksheet where applicable; Transfer and Conduct Certificate (CLC); JEE Main rank card for B.Tech; OJEE rank card where applicable; GATE score card for GATE-qualified M.Tech candidates; three passport-size colour photographs; blood group report; candidate Aadhaar card; parents' Aadhaar card; applicable reservation certificate; residence certificate for reserved category candidates; and admission fee. Requirements differ by program. Carry original documents for verification.",
+      "source_name": "Admission Brochure 2026-27, Section 8",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "fees",
+      "category": "fees",
+      "title": "Program Fee Structure",
+      "keywords": [
+        "fees", "fee", "tuition", "cost",
+        "semester", "btech", "mtech", "mca",
+        "imca", "msc", "phd", "payment",
+        "admission fee"
+      ],
+      "content": "According to the 2026-27 admission brochure, fees per semester are: B.Tech regular - Rs. 1,20,000; B.Tech lateral entry - Rs. 1,20,000; M.Tech - Rs. 75,000; Integrated MCA (iMCA) - Rs. 70,000; MCA - Rs. 85,000; M.Sc VLSI, Data Science and Embedded Electronics and IIoT - Rs. 75,000; M.Sc Molecular Medicine - Rs. 1,88,000; Ph.D. - Rs. 15,000. A one-time UG admission fee of Rs. 20,000 applies. A one-time PG admission fee of Rs. 10,000 applies. Ph.D. candidates pay a one-time admission fee of Rs. 10,000 and registration fee of Rs. 20,000. A Rs. 1,000 counselling fee applies to university-level counselling admissions. A 5% rebate on total fees is mentioned for eligible candidates paying the annual fee in full at the beginning of the academic session. Verify the latest fee notice before payment.",
+      "source_name": "Admission Brochure 2026-27, Section 16",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "scholarships",
+      "category": "scholarships",
+      "title": "Scholarship Opportunities",
+      "keywords": [
+        "scholarship", "financial aid", "fee waiver",
+        "jee rank", "merit", "financial support",
+        "discount", "tuition"
+      ],
+      "content": "The 2026-27 brochure lists B.Tech regular scholarships for candidates with at least 70% marks in both Class 10 and Class 12: JEE Main CRL rank 50,001 to 75,000 receives Rs. 25,000 per semester; rank 25,000 to 50,000 receives Rs. 50,000 per semester; rank below 25,000 receives Rs. 75,000 per semester. The scholarship is initially applicable to the first semester. Continuation requires CGPA of at least 8.5, no backlog papers, at least 80% attendance and no pending disciplinary cases. It is not applicable to TFW students. Other programs have separate scholarship conditions in the official brochure.",
+      "source_name": "Admission Brochure 2026-27, Section 12",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "hostel",
+      "category": "hostel",
+      "title": "Hostel Facilities and Charges",
+      "keywords": [
+        "hostel", "accommodation", "residence",
+        "room", "mess", "hostel fee",
+        "rent", "ac", "non ac"
+      ],
+      "content": "The 2026-27 brochure lists hostel rent per semester including: four-sharing non-AC Rs. 21,000; four-sharing AC Rs. 32,000; three-sharing AC with attached toilet Rs. 47,000; three-sharing AC Rs. 41,000; three-sharing non-AC Rs. 23,000; two-sharing AC with attached toilet Rs. 47,000. A one-time non-refundable hostel registration charge of Rs. 9,000 applies. Hostel residents pay a mess advance of Rs. 22,500 per semester, adjusted against actual monthly mess charges. Hostel availability and current charges should be confirmed with the university.",
+      "source_name": "Admission Brochure 2026-27, Section 14",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    },
+    {
+      "id": "important_dates",
+      "category": "dates",
+      "title": "Admission Calendar and Important Dates",
+      "keywords": [
+        "dates", "deadline", "last date",
+        "application date", "calendar",
+        "2026", "2027", "admission open",
+        "admission closed", "schedule"
+      ],
+      "content": "The published 2026-27 undergraduate admission page lists 24 March 2026 as the opening date for university-level applications and 15 June 2026 as the last date for the first round of university-level counselling applications. These dates belong to the 2026-27 admission cycle and have passed as of 21 November 2026. Do not describe them as upcoming or confirm that applications are currently open. Students must check the official website and the relevant OJEE calendar for the latest admission schedule.",
+      "source_name": "Official Silicon University Undergraduate Admissions page",
+      "source_url": "https://silicon.ac.in/undergraduate-admissions/"
+    },
+    {
+      "id": "contact",
+      "category": "contact",
+      "title": "Admission Office Contact Information",
+      "keywords": [
+        "contact", "phone", "telephone",
+        "email", "admission office",
+        "enquiry", "help", "address",
+        "office", "support"
+      ],
+      "content": "Silicon University is located at Silicon Hills, Patia, Bhubaneswar - 751024, Odisha, India. The 2026-27 admission brochure lists general enquiry email admission@silicon.ac.in and phone numbers 99372 89499 and 0674-2725448. The brochure advises calling between 9:30 AM and 5:30 PM on working days. Students can also use the official website contact and admission enquiry pages.",
+      "source_name": "Admission Brochure 2026-27, Contact Us",
+      "source_url": "https://silicon.ac.in/wp-content/uploads/2026/03/Admission-Brochure-2026-27.pdf"
+    }
+  ]
+}
